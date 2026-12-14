@@ -1,5 +1,7 @@
 # Digit Recognizer
-<img width="1192" height="1452" alt="image" src="https://github.com/user-attachments/assets/161757dd-509d-499b-86af-e7d368dd87ee" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/161757dd-509d-499b-86af-e7d368dd87ee" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/bd588df3-8d81-4630-a2bb-671f2e0e101f" />
+
 
 A small neural network that recognizes handwritten digits (0 to 9), written with NumPy.
 
